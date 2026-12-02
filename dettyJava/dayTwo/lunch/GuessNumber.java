@@ -11,11 +11,11 @@ public class GuessNumber {
   int guessNumber = 25;
   
     if (number > guessNumber) {
-        System.out.print("Guess too high");
+        System.out.println("Guess too high");
     } else if (number < guessNumber) {
-        System.out.print("Guess too low");
-    } else if (number === guessNumber) {
-        System.out.print("HURRAY! YOU GUESSED IT!!");
+        System.out.println("Guess too low");
+    } else if (number == guessNumber) {
+        System.out.println("HURRAY! YOU GUESSED IT!!");
     }
   
   for (int counter = 0; counter < count; count++) {
